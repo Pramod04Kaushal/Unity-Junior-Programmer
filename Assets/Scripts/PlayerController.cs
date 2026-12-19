@@ -12,7 +12,7 @@ public class PlayerController : MonoBehaviour
     public InputAction moveAction;
 
     //Current input value (x = left/right, y = forward/backward) , kept private for internal use
-    public Vector2 moveInput;
+    private Vector2 moveInput;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
